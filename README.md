@@ -64,4 +64,3 @@ The model artifact should only be loaded from this trusted project; Python jobli
 Daqing Chen (2015), [Online Retail, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online-retail), [DOI:10.24432/C5BW33](https://doi.org/10.24432/C5BW33), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original transaction data are unchanged in the workbook; cleaning, aggregated features and derivative analysis are documented in the report.
 
 Gross purchase value excludes refunds and cancellations, so it is not net revenue. Clustering is descriptive; silhouette is internal validation only. Copy is template-generated, not an LLM integration. Synthetic results cannot identify the best creative or establish sales lift. No real ads are sent.
-

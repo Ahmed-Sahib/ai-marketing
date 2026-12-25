@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.xlsx
+data/*.zip
+artifacts/*.sqlite*
+artifacts/*.joblib
+.preview/
+
+AI_Marketing_Submission.zip
+.env
+.env.*
+.streamlit/secrets.toml
+artifacts/agent_runs/

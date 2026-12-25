@@ -1,0 +1,3 @@
+cluster,customers,recency,frequency,monetary,total_revenue,segment
+0,2672,97.0,1.0,356.35,1315097.16,Dormant occasional buyers · 0
+1,1662,17.0,6.0,2035.6799999999998,7406911.8100000005,Active loyal customers · 1
